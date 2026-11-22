@@ -1,0 +1,102 @@
+{
+ "generated_at": "2026-11-22T08:19:14Z",
+ "close_date": "2026-11-16",
+ "mode": "live",
+ "profile": "adventurous",
+ "sleeves": {
+  "core": {
+   "targets": [
+    {
+     "ticker": "XLE",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLV",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLP",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "SHY",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLF",
+     "target_weight_pct": 13.0
+    }
+   ],
+   "ranking": [
+    {
+     "ticker": "XLE",
+     "momentum_pct": 12.6
+    },
+    {
+     "ticker": "XLV",
+     "momentum_pct": 12.6
+    },
+    {
+     "ticker": "XLP",
+     "momentum_pct": 11.1
+    },
+    {
+     "ticker": "DBC",
+     "momentum_pct": 8.1
+    },
+    {
+     "ticker": "XLF",
+     "momentum_pct": 2.8
+    },
+    {
+     "ticker": "XLB",
+     "momentum_pct": 0.5
+    },
+    {
+     "ticker": "VNQ",
+     "momentum_pct": -0.2
+    },
+    {
+     "ticker": "IEF",
+     "momentum_pct": -0.8
+    },
+    {
+     "ticker": "XLU",
+     "momentum_pct": -1.5
+    },
+    {
+     "ticker": "TLT",
+     "momentum_pct": -1.9
+    }
+   ]
+  },
+  "satellite": {
+   "buys": [],
+   "sells": [
+    {
+     "ticker": "ANET",
+     "price": 167.62,
+     "exit_reason": "below the 40-week average"
+    },
+    {
+     "ticker": "AMD",
+     "price": 424.39,
+     "exit_reason": "below the 40-week average"
+    },
+    {
+     "ticker": "TLN",
+     "price": 332.92,
+     "exit_reason": "below the 40-week average"
+    }
+   ],
+   "holds": []
+  },
+  "moonshot": {
+   "buys": [],
+   "sells": [],
+   "holds": []
+  }
+ },
+ "shadow_sleeves": [],
+ "missed": []
+}
