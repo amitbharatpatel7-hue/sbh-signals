@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-11-29T08:19:08Z",
+ "close_date": "2026-11-23",
+ "mode": "live",
+ "profile": "adventurous",
+ "sleeves": {
+  "core": {
+   "targets": [
+    {
+     "ticker": "XLV",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLE",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLP",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "SHY",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLB",
+     "target_weight_pct": 13.0
+    }
+   ],
+   "ranking": [
+    {
+     "ticker": "XLV",
+     "momentum_pct": 17.0
+    },
+    {
+     "ticker": "XLE",
+     "momentum_pct": 16.7
+    },
+    {
+     "ticker": "XLP",
+     "momentum_pct": 14.1
+    },
+    {
+     "ticker": "DBC",
+     "momentum_pct": 9.6
+    },
+    {
+     "ticker": "XLB",
+     "momentum_pct": 6.7
+    },
+    {
+     "ticker": "XLF",
+     "momentum_pct": 6.4
+    },
+    {
+     "ticker": "VNQ",
+     "momentum_pct": 3.8
+    },
+    {
+     "ticker": "XLY",
+     "momentum_pct": 1.5
+    },
+    {
+     "ticker": "XLU",
+     "momentum_pct": 0.7
+    },
+    {
+     "ticker": "EFA",
+     "momentum_pct": -0.0
+    }
+   ]
+  },
+  "satellite": {
+   "buys": [
+    {
+     "ticker": "ANET",
+     "price": 174.73,
+     "rank_score": 0.05,
+     "half_size": false
+    }
+   ],
+   "sells": [],
+   "holds": []
+  },
+  "moonshot": {
+   "buys": [],
+   "sells": [],
+   "holds": []
+  }
+ },
+ "shadow_sleeves": [],
+ "missed": []
+}
