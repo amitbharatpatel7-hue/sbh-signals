@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-20T08:19:29Z",
+ "close_date": "2026-12-14",
+ "mode": "live",
+ "profile": "adventurous",
+ "sleeves": {
+  "core": {
+   "targets": [
+    {
+     "ticker": "XLE",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLV",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "XLP",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "SHY",
+     "target_weight_pct": 13.0
+    },
+    {
+     "ticker": "VNQ",
+     "target_weight_pct": 13.0
+    }
+   ],
+   "ranking": [
+    {
+     "ticker": "XLE",
+     "momentum_pct": 15.7
+    },
+    {
+     "ticker": "XLV",
+     "momentum_pct": 14.4
+    },
+    {
+     "ticker": "XLP",
+     "momentum_pct": 11.0
+    },
+    {
+     "ticker": "DBC",
+     "momentum_pct": 8.7
+    },
+    {
+     "ticker": "VNQ",
+     "momentum_pct": 6.3
+    },
+    {
+     "ticker": "XLU",
+     "momentum_pct": 2.1
+    },
+    {
+     "ticker": "XLY",
+     "momentum_pct": 1.5
+    },
+    {
+     "ticker": "XLF",
+     "momentum_pct": 1.2
+    },
+    {
+     "ticker": "XLB",
+     "momentum_pct": 1.2
+    },
+    {
+     "ticker": "SPY",
+     "momentum_pct": 0.6
+    }
+   ]
+  },
+  "satellite": {
+   "buys": [
+    {
+     "ticker": "MPWR",
+     "price": 1537.67,
+     "rank_score": 0.24,
+     "half_size": false
+    },
+    {
+     "ticker": "NTAP",
+     "price": 198.07,
+     "rank_score": 0.18,
+     "half_size": false
+    }
+   ],
+   "sells": [],
+   "holds": [
+    {
+     "ticker": "ANET",
+     "stop_price": 169.65,
+     "trail_pct": 25.0,
+     "entry_date": "2026-11-23"
+    },
+    {
+     "ticker": "TLN",
+     "stop_price": 306.86,
+     "trail_pct": 25.0,
+     "entry_date": "2026-11-30"
+    }
+   ]
+  },
+  "moonshot": {
+   "buys": [],
+   "sells": [],
+   "holds": []
+  }
+ },
+ "shadow_sleeves": [],
+ "missed": []
+}
